@@ -1,0 +1,49 @@
+#cloc-rad {
+    border: 2px solid black;
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    margin-left: 38%;
+    margin-top: 8%;
+    font-size: 66px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    letter-spacing: 4px;
+    background-color: #000;
+    color: cyan;
+    box-shadow: 0 0 20px cyan;
+    cursor: pointer;
+}
+
+@media(max-width:412px) {
+    .dig-clo {
+        font-size: 10px;
+    }
+
+    #cloc-rad {
+        position: relative;
+        right: 27%;
+        margin-top: 55%;
+    }
+}
+
+.dig-clo {
+    font-style: italic;
+    transition: 0.3s;
+    color: white;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.dig-clo:hover {
+    color: cyan;
+    transform: scale(1.1);
+}
+
+body {
+    background-color: black;
+}
